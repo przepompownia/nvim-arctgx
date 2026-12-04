@@ -11,6 +11,7 @@
   },
   "workspace": {
     "ignoreDir": [
+      "tests",
       "snippets",
       "tools",
       "bin",
