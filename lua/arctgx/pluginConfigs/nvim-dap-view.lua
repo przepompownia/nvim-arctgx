@@ -39,6 +39,9 @@ require('arctgx.lazy').setupOnLoad('dap', {
           hide = {'php'},
         },
       },
+      virtual_text = {
+        enabled = true,
+      },
     })
     dap.listeners.after.event_stopped['dap-view-config'] = function ()
       api.nvim_exec_autocmds('FileType', {
