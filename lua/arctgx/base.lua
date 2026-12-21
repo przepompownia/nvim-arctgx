@@ -90,6 +90,10 @@ do
       return callback()
     end
 
+    if 'directory' == vim.bo[buf].filetype then
+      return api.nvim_buf_get_name(buf)
+    end
+
     local ok, fileDir = pcall(vim.uv.fs_realpath, api.nvim_buf_get_name(buf))
     if not ok or fileDir == nil then
       return assert(vim.uv.cwd())
